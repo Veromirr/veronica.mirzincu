@@ -1,11 +1,12 @@
 # Marketing Freelancing Portfolio - PRD
 
 ## Original Problem Statement
-Build a marketing freelancing portfolio landing page for Veronica Mirzincu with the following:
-- Design layout based on provided screenshot reference
-- Color scheme matching the CV (monochromatic: white background, black text, grey accents)
-- Showcase brand strategy and digital marketing services
-- Include case studies, services, and contact functionality
+Build a marketing freelancing portfolio landing page for Veronica Mirzincu:
+- Sage green minimalist color scheme (soft, calm, professional)
+- Serif fonts for headings (Crimson Text), sans-serif for body
+- Sections: Home, Case Studies, Services, CV (downloadable), Contact (email only)
+- No testimonials
+- All user-provided content preserved exactly as written
 
 ## User Information
 **Name:** Veronica Mirzincu
@@ -15,117 +16,98 @@ Build a marketing freelancing portfolio landing page for Veronica Mirzincu with 
 ## Core Requirements
 
 ### Design Requirements
-- Monochromatic color scheme from CV: White (#FFFFFF), Near-Black (#000000/#1A1A1A), Grey (#C0C0C0)
-- Clean, professional layout matching screenshot reference
-- Responsive design for all screen sizes
-- Black buttons with white text
-- Grayscale portfolio images
+- Soft sage green color palette (#5d7a5d, #4a6347) with white and subtle grey
+- Serif typography (Crimson Text) for headings
+- Sans-serif for body text
+- Clean, minimalist design for clarity and calm
+- Responsive design
 - Smooth scrolling navigation
 
 ### Content Sections
-1. **Header** - Fixed navigation with name and menu links (Home, Portfolio, Services, Contact)
-2. **Hero Section** - Headline, tagline, CTA button, professional photo
-3. **Introduction Section** - Personal introduction and core services list
-4. **Testimonials** - Client quotes for social proof (2 sections)
-5. **Portfolio/Case Studies** - 4 case studies in grid layout:
+1. **Header** - Fixed navigation: Home, Case Studies, Services, CV, Contact
+2. **Home Section** 
+   - Headline: "I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan."
+   - 3 numbered cards with core services
+3. **Case Studies Section** - 4 detailed case studies:
    - Brand strategy & messaging alignment
    - Content Strategy & Social Planning
-   - Campaign Strategy & Deployment
-   - HubSpot CRM & Reporting
-6. **Services Section** - 4 services offered:
+   - Campaign Strategy & Deployment (Webinar + Whitepaper)
+   - HubSpot Marketing, CRM & Reporting Optimisation
+   - Each with: Context, Problem, My role, Outcome, What's in for YOU?
+4. **Services Section** - 4 services:
    - Marketing Clarity Session
    - Marketing Strategy & Planning
    - One-off Project Support
    - CRM Setup & Management
-7. **Contact Section** - Contact form with Name, Email, Message fields
-8. **Footer** - Copyright and social links
+5. **CV Section** - Downloadable PDF with button
+6. **Contact Section** - Email display only (no form)
+7. **Footer** - Copyright notice
 
 ## What's Been Implemented (December 2025)
 
-### ✅ Phase 1: Frontend Implementation (Completed)
+### ✅ Phase 2: Complete Restructure (Completed)
 - **Date:** December 20, 2025
-- **Components Created:**
-  - Main landing page component (`/app/frontend/src/pages/LandingPage.jsx`)
-  - Integrated shadcn/ui components (Button, Input, Textarea)
-  - Responsive layout with grid system
+
+- **Major Changes:**
+  - Removed: Hero images, testimonials, contact form
+  - Added: CV download section, email-only contact
+  - Restructured: All sections per user requirements
+  - Updated: Sage green color scheme throughout
+  - Typography: Crimson Text serif for headings
+
+- **Components:**
+  - Main landing page (`/app/frontend/src/pages/LandingPage.jsx`)
+  - Sage green color palette in tailwind.config.js
+  - Crimson Text font from Google Fonts
   
-- **Features Implemented:**
-  - Fixed header with smooth scroll navigation
-  - Hero section with CTA button
-  - Introduction section with core services
-  - Case studies grid (4 items) with grayscale images
-  - Two testimonial sections for social proof
-  - Services section (4 services) with detailed benefits
-  - Contact form (frontend-only, displays alert on submission)
-  - Footer with social media icons
-  - Monochromatic color scheme applied throughout
-  - Smooth scrolling and hover transitions
-  - Professional placeholder images from Unsplash
+- **Features:**
+  - Home section with 3 numbered service cards
+  - 4 detailed case studies with full content structure
+  - 4 services with "You get" benefits
+  - CV download button (opens PDF in new tab)
+  - Simple email contact display
+  - Smooth scroll navigation
+  - Minimalist sage green design
 
 - **Technical Stack:**
   - React 19.0.0
-  - Shadcn/ui components
-  - Tailwind CSS
+  - Tailwind CSS with custom sage colors
+  - Crimson Text (Google Fonts) for headings
   - Lucide React icons
-  - React Router DOM
+  - Shadcn/ui Button component
 
 ## Prioritized Backlog
 
-### P0 Features (Critical - Not Yet Implemented)
-- [ ] Backend API for contact form submission
-- [ ] Email notification system for form submissions
-- [ ] Form data storage in MongoDB
+### P0 Features (Not Yet Implemented)
+- [ ] Replace placeholder email (veronica@example.com) with actual email
 
-### P1 Features (High Priority - Future Enhancements)
-- [ ] Individual case study detail pages with full project breakdowns
-- [ ] CMS integration for easy content updates
-- [ ] Blog section for thought leadership content
-- [ ] Analytics integration (Google Analytics or similar)
+### P1 Features (Future Enhancements)
+- [ ] Add profile photo to home section
+- [ ] Analytics integration
 - [ ] SEO optimization (meta tags, structured data)
-- [ ] Loading states and error handling for form submission
+- [ ] Add more case studies as portfolio grows
+- [ ] Blog section for thought leadership
 
 ### P2 Features (Nice to Have)
-- [ ] Replace placeholder profile photo with actual photo
-- [ ] Replace portfolio images with actual project screenshots
-- [ ] Testimonials carousel for more client reviews
-- [ ] Newsletter signup integration
-- [ ] Social media feed integration
-- [ ] Downloadable case study PDFs
-- [ ] Booking calendar integration for consultations
-- [ ] LinkedIn profile integration
+- [ ] Dark mode toggle
+- [ ] Print-friendly CV view
+- [ ] Case study detail pages with expanded content
+- [ ] Animated transitions
+- [ ] LinkedIn badge/integration
 
 ## Next Action Items
-1. Replace placeholder images with actual photos and portfolio images
-2. Implement backend API for contact form
-3. Set up email notifications for form submissions
-4. Add individual case study detail pages
-5. Integrate analytics for tracking visitor behavior
-
-## API Contracts (For Future Backend Implementation)
-
-### Contact Form Submission
-**Endpoint:** `POST /api/contact`
-**Request Body:**
-```json
-{
-  "name": "string",
-  "email": "string",
-  "message": "string"
-}
-```
-**Response:**
-```json
-{
-  "success": true,
-  "message": "Thank you for your message. We'll get back to you within 24 hours."
-}
-```
+1. Update email address from placeholder to actual email
+2. Consider adding profile photo to home section
+3. Test CV download functionality
+4. Add meta tags for SEO
+5. Test responsiveness on mobile devices
 
 ## Notes
-- Currently, the contact form is frontend-only and shows a browser alert on submission
-- All images are placeholders from Unsplash
-- No backend or database integration yet
-- Portfolio is a static single-page application
+- No backend required - fully static site
+- CV is hosted and downloaded from external URL
+- All content preserved exactly as provided by user
+- No form submissions - email contact only
+- Testimonials removed per user request
 
 ---
 *Last Updated: December 20, 2025*

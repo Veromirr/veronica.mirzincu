@@ -2,6 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&display=swap');
+
 body {
     margin: 0;
     font-family:
@@ -80,6 +82,16 @@ code {
     body {
         @apply bg-background text-foreground;
     }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Serif font for headings */
+.font-serif {
+    font-family: 'Crimson Text', 'Times New Roman', serif;
 }
 
 @layer base {

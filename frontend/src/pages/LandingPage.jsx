@@ -1,56 +1,125 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Button } from '../components/ui/button';
-import { Input } from '../components/ui/input';
-import { Textarea } from '../components/ui/textarea';
-import { Mail, Linkedin } from 'lucide-react';
+import { Mail, Download, FileText } from 'lucide-react';
 
 const LandingPage = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('Form submitted:', formData);
-    alert('Thank you for your message! I will get back to you soon.');
-    setFormData({ name: '', email: '', message: '' });
-  };
-
-  const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value
-    });
-  };
-
   const caseStudies = [
     {
-      title: 'Brand strategy & messaging alignment',
-      description: 'A defined brand strategy with clear positioning and consistent messaging across all channels.',
-      image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80'
+      id: 1,
+      title: '1. Brand strategy & messaging alignment',
+      context: 'The business X is operating in a complex, regulated environment. The brand had evolved organically, resulting in inconsistent messaging and an unclear marketing position.',
+      problem: [
+        'Inconsistent brand messaging across channels',
+        'Unclear positioning and value proposition',
+        'Website content not aligned with target audience needs or pain points'
+      ],
+      role: 'Acted as the central marketing lead, coordinating between a brand strategist/researcher, content and web developers to bring structure and alignment to the brand.',
+      actions: [
+        'Supported the development of a clear brand strategy grounded in audience research',
+        'Worked with stakeholders to define a focused value proposition and USP',
+        'Ensured brand messaging was consistently applied across website and social channels',
+        'Supported a full website refresh to align content, structure, and messaging with target customer needs'
+      ],
+      outcome: [
+        'A defined brand strategy with a clear and differentiated value proposition',
+        'Consistent messaging across website and social media',
+        'New website aligned to target audiences and commercial objectives'
+      ],
+      benefits: [
+        'A clear, confident positioning instead of mixed messages',
+        'One consistent story across websites and channels instead of fragmentation',
+        'Better-qualified leads instead of no visible leads traction'
+      ]
     },
     {
-      title: 'Content Strategy & Social Planning',
-      description: '40% follower growth and 52% increase in high-quality leads YoY through structured content planning.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80'
+      id: 2,
+      title: '2. Content Strategy & Social Planning',
+      context: 'Marketing activity was ongoing but lacked a clear, long-term content strategy. Messaging varied across channels and did not consistently support business priorities.',
+      problem: [
+        'No structured content or social strategy',
+        'Inconsistent messaging across platforms',
+        'Limited ability to build momentum or audience trust over time'
+      ],
+      role: 'Owned content strategy and social planning, working closely with internal stakeholders to align content with business goals.',
+      actions: [
+        'Created a 12-month content strategy covering always-on content, campaigns, and event-led activity',
+        'Defined core messaging pillars aligned with audience needs',
+        'Planned and coordinated social content across channels to ensure clarity, consistency and constancy'
+      ],
+      outcome: [
+        '40% growth in followers across all social channels',
+        '52% in high qualitative lead YoY',
+        'Clear, consistent messaging across platforms',
+        'Improved engagement and content coherence over time'
+      ],
+      benefits: [
+        'A clear content direction instead of ad-hoc posting',
+        'Consistent messaging over time instead of one-off activity',
+        'Sustainable audience growth instead of short-term spikes'
+      ]
     },
     {
-      title: 'Campaign Strategy & Deployment',
-      description: '80% webinar attendance rate and 50% increase in high-quality leads through integrated campaigns.',
-      image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80'
+      id: 3,
+      title: '3. Campaign Strategy & Deployment (Webinar + Whitepaper)',
+      context: 'A thematic campaign was required to demonstrate specialist expertise and thought leadership, centred around a webinar and supporting whitepaper.',
+      problem: [
+        'Need to clearly demonstrate specialist capabilities',
+        'Build thought leadership on a complex topic',
+        'Generate high-quality leads rather than volume'
+      ],
+      role: 'Supported end-to-end campaign planning and execution in collaboration with external marketing agencies.',
+      actions: [
+        'Leading webinar setup to Zoom and leads delivery through Hubspot',
+        'Coordinated content creation for thought leadership (webinar + whitepaper) with internal stakeholders',
+        'Amplified campaign through social media, paid LinkedIn advertising, and email marketing',
+        'Ensured messaging consistency across all touchpoints'
+      ],
+      outcome: [
+        '80% webinar attendance rate from registrations',
+        '50% increase in high-quality leads',
+        '1 opportunity won directly from the campaign',
+        'Strong positioning of capabilities expertise'
+      ],
+      benefits: [
+        'Credible and honest blog pieces instead of promotional noise',
+        'Campaigns built for lead quality instead of volume',
+        'Clear campaign performance visibility instead of guesswork'
+      ]
     },
     {
-      title: 'HubSpot CRM & Reporting',
-      description: 'Structured CRM and clear sales pipeline with improved reporting and cross-team alignment.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80'
+      id: 4,
+      title: '4. HubSpot Marketing, CRM & Reporting Optimisation',
+      context: 'The business was using HubSpot, but CRM and pipeline structure were inconsistent, limiting visibility into performance and impacting business development reporting.',
+      problem: [
+        'Disorganised CRM and unclear sales funnel stages',
+        'Inaccurate or incomplete data',
+        'Limited ability to report on pipeline health and marketing contribution'
+      ],
+      role: 'Primary owner of HubSpot Marketing Hub and CRM optimisation, working closely with sales and accounts teams.',
+      actions: [
+        'Defined and implemented clear sales funnel stages',
+        'Optimised deal stages and lifecycle alignment',
+        'Cleaned and structured CRM data (contacts, companies, deals)',
+        'Worked cross-functionally to improve data accuracy and consistency',
+        'Built and maintained pipeline and funnel performance reports'
+      ],
+      outcome: [
+        'Clear, structured CRM and sales pipeline',
+        'Improved accuracy of pipeline and conversion reporting',
+        'Better visibility for leadership and business development teams',
+        'Stronger alignment between marketing activity and sales outcomes'
+      ],
+      benefits: [
+        'A reliable sales pipeline instead of fragmented CRM data',
+        'Shared visibility across marketing and sales instead of misalignment',
+        'Clear, usable reporting instead of unclear numbers'
+      ]
     }
   ];
 
   const services = [
     {
-      title: 'Marketing Clarity Session',
+      title: '1. Marketing Clarity Session',
       description: 'Most small business owners feel stuck, overwhelmed, or unsure where to start with marketing. I help you make sense of what\'s working, what to stop, and what to focus on.',
       benefits: [
         'Clear priorities so your time and budget work harder',
@@ -59,7 +128,7 @@ const LandingPage = () => {
       ]
     },
     {
-      title: 'Marketing Strategy & Planning',
+      title: '2. Marketing Strategy & Planning',
       description: 'If you want to move from confusion to action, I create a simple marketing plan that tells you what to say, where to show up, and how to make it work.',
       benefits: [
         'Clear messaging your customers can understand',
@@ -68,7 +137,7 @@ const LandingPage = () => {
       ]
     },
     {
-      title: 'One-off Project Support',
+      title: '3. One-off Project Support',
       description: 'Stuck on a campaign, launch, or website update? I provide short-term, practical help to get projects moving.',
       benefits: [
         'Hands-on guidance for social media, website content, or campaigns',
@@ -76,7 +145,7 @@ const LandingPage = () => {
       ]
     },
     {
-      title: 'CRM Setup & Management',
+      title: '4. CRM Setup & Management',
       description: 'If your leads and data feel messy, I help you set up or clean your CRM so it works for you, not the other way around.',
       benefits: [
         'Organised CRM and clear sales pipeline',
@@ -86,115 +155,120 @@ const LandingPage = () => {
     }
   ];
 
+  const handleDownloadCV = () => {
+    window.open('https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/uvqjg7co_Veronica_Mirzincu_Freelance_Marketing_Strategist.pdf', '_blank');
+  };
+
   return (
     <div className="min-h-screen bg-white">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 bg-white z-50 border-b border-gray-200">
+      <header className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-bold text-black">Veronica Mirzincu</h1>
+          <h1 className="text-xl font-bold text-gray-900">Veronica Mirzincu</h1>
           <nav className="flex gap-8">
-            <a href="#home" className="text-black hover:text-gray-600 transition-colors">Home</a>
-            <a href="#portfolio" className="text-black hover:text-gray-600 transition-colors">Portfolio</a>
-            <a href="#services" className="text-black hover:text-gray-600 transition-colors">Services</a>
-            <a href="#contact" className="text-black hover:text-gray-600 transition-colors">Contact</a>
+            <a href="#home" className="text-gray-700 hover:text-sage-600 transition-colors font-medium">Home</a>
+            <a href="#case-studies" className="text-gray-700 hover:text-sage-600 transition-colors font-medium">Case Studies</a>
+            <a href="#services" className="text-gray-700 hover:text-sage-600 transition-colors font-medium">Services</a>
+            <a href="#cv" className="text-gray-700 hover:text-sage-600 transition-colors font-medium">CV</a>
+            <a href="#contact" className="text-gray-700 hover:text-sage-600 transition-colors font-medium">Contact</a>
           </nav>
         </div>
       </header>
 
-      {/* Hero Section */}
-      <section id="home" className="pt-32 pb-20 px-6">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-5xl font-bold text-black mb-6 leading-tight">
-                Marketing Strategy That Brings Clarity and Focus
-              </h2>
-              <p className="text-lg text-gray-700 mb-8">
-                I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan.
+      {/* Home Section */}
+      <section id="home" className="pt-32 pb-24 px-6 bg-gradient-to-br from-sage-50 to-white">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-8 leading-tight">
+            I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan.
+          </h2>
+          
+          <div className="mt-16 grid md:grid-cols-3 gap-8 text-left">
+            <div className="bg-white p-8 rounded-lg shadow-sm border border-sage-100">
+              <div className="text-sage-600 font-bold text-lg mb-3">1.</div>
+              <p className="text-gray-700 leading-relaxed">
+                Building a clear positioning and consistent messaging of your product or services.
               </p>
-              <Button 
-                className="bg-black text-white hover:bg-gray-800 px-8 py-6 text-lg font-semibold"
-                onClick={() => document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })}
-              >
-                BOOK A FREE CONSULT
-              </Button>
             </div>
-            <div className="flex justify-center">
-              <div className="w-80 h-80 rounded-full overflow-hidden bg-gray-200">
-                <img 
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" 
-                  alt="Veronica Mirzincu"
-                  className="w-full h-full object-cover"
-                />
-              </div>
+            <div className="bg-white p-8 rounded-lg shadow-sm border border-sage-100">
+              <div className="text-sage-600 font-bold text-lg mb-3">2.</div>
+              <p className="text-gray-700 leading-relaxed">
+                Developing a marketing strategy with a structured content plan.
+              </p>
+            </div>
+            <div className="bg-white p-8 rounded-lg shadow-sm border border-sage-100">
+              <div className="text-sage-600 font-bold text-lg mb-3">3.</div>
+              <p className="text-gray-700 leading-relaxed">
+                Producing simple marketing reporting that can be understood to show results.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Introduction Section */}
-      <section className="py-20 px-6 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-              <h3 className="text-4xl font-bold text-black mb-6">Hi, I'm Veronica!</h3>
-              <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-                I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan.
-              </p>
-              
-              <h4 className="text-2xl font-semibold text-black mb-4">Core Services:</h4>
-              <ul className="space-y-4 text-gray-700">
-                <li className="flex items-start">
-                  <span className="mr-3 mt-1">•</span>
-                  <span>Building a clear positioning and consistent messaging of your product or services.</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="mr-3 mt-1">•</span>
-                  <span>Developing a marketing strategy with a structured content plan.</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="mr-3 mt-1">•</span>
-                  <span>Producing simple marketing reporting that can be understood to show results.</span>
-                </li>
-              </ul>
-            </div>
-            <div className="flex justify-center items-center">
-              <img 
-                src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&q=80" 
-                alt="Marketing workspace"
-                className="rounded-lg shadow-lg w-full"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonial 1 */}
-      <section className="py-16 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <blockquote className="text-3xl font-bold text-black mb-4">
-            "A clear, confident positioning instead of mixed messages. One consistent story across websites and channels instead of fragmentation."
-          </blockquote>
-          <p className="text-gray-600 font-medium">— Marketing Strategy Client</p>
-        </div>
-      </section>
-
-      {/* Portfolio/Case Studies Section */}
-      <section id="portfolio" className="py-20 px-6 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {caseStudies.map((study, index) => (
-              <div key={index} className="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                <div className="h-48 bg-gray-200 overflow-hidden">
-                  <img 
-                    src={study.image} 
-                    alt={study.title}
-                    className="w-full h-full object-cover grayscale"
-                  />
-                </div>
-                <div className="p-6">
-                  <h4 className="text-lg font-bold text-black mb-3">{study.title}</h4>
-                  <p className="text-sm text-gray-600">{study.description}</p>
+      {/* Case Studies Section */}
+      <section id="case-studies" className="py-24 px-6 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-16 text-center">Case Studies</h3>
+          
+          <div className="space-y-16">
+            {caseStudies.map((study) => (
+              <div key={study.id} className="bg-sage-50/30 p-8 md:p-12 rounded-lg border border-sage-100">
+                <h4 className="text-2xl font-serif font-bold text-gray-900 mb-6">{study.title}</h4>
+                
+                <div className="space-y-6">
+                  <div>
+                    <h5 className="font-semibold text-gray-900 mb-2">Context:</h5>
+                    <p className="text-gray-700 leading-relaxed">{study.context}</p>
+                  </div>
+                  
+                  <div>
+                    <h5 className="font-semibold text-gray-900 mb-2">Problem:</h5>
+                    <ul className="space-y-2">
+                      {study.problem.map((item, idx) => (
+                        <li key={idx} className="text-gray-700 flex items-start">
+                          <span className="text-sage-600 mr-2">•</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  
+                  <div>
+                    <h5 className="font-semibold text-gray-900 mb-2">My role:</h5>
+                    <p className="text-gray-700 leading-relaxed mb-3">{study.role}</p>
+                    <ul className="space-y-2">
+                      {study.actions.map((action, idx) => (
+                        <li key={idx} className="text-gray-700 flex items-start">
+                          <span className="text-sage-600 mr-2">•</span>
+                          <span>{action}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  
+                  <div>
+                    <h5 className="font-semibold text-gray-900 mb-2">Outcome:</h5>
+                    <ul className="space-y-2">
+                      {study.outcome.map((item, idx) => (
+                        <li key={idx} className="text-gray-700 flex items-start">
+                          <span className="text-sage-600 mr-2">•</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  
+                  <div className="bg-sage-100/50 p-6 rounded-lg mt-6">
+                    <h5 className="font-semibold text-gray-900 mb-3">What's in for YOU?</h5>
+                    <ul className="space-y-2">
+                      {study.benefits.map((benefit, idx) => (
+                        <li key={idx} className="text-gray-700 flex items-start">
+                          <span className="text-sage-600 mr-2">•</span>
+                          <span>{benefit}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </div>
             ))}
@@ -202,31 +276,23 @@ const LandingPage = () => {
         </div>
       </section>
 
-      {/* Testimonial 2 */}
-      <section className="py-16 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <blockquote className="text-3xl font-bold text-black mb-4">
-            "A clear content direction instead of ad-hoc posting. Consistent messaging over time instead of one-off activity."
-          </blockquote>
-          <p className="text-gray-600 font-medium">— Content Strategy Client</p>
-        </div>
-      </section>
-
       {/* Services Section */}
-      <section id="services" className="py-20 px-6 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <h3 className="text-4xl font-bold text-black mb-12 text-center">Services</h3>
+      <section id="services" className="py-24 px-6 bg-sage-50/30">
+        <div className="max-w-6xl mx-auto">
+          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-16 text-center">Services</h3>
+          
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="bg-white p-8 rounded-lg shadow-sm">
-                <h4 className="text-2xl font-bold text-black mb-4">{service.title}</h4>
-                <p className="text-gray-700 mb-6">{service.description}</p>
-                <div className="space-y-2">
-                  <p className="font-semibold text-black">You get:</p>
-                  <ul className="space-y-2 text-gray-700">
+              <div key={index} className="bg-white p-8 rounded-lg shadow-sm border border-sage-100">
+                <h4 className="text-xl font-serif font-bold text-gray-900 mb-4">{service.title}</h4>
+                <p className="text-gray-700 leading-relaxed mb-6">{service.description}</p>
+                
+                <div className="bg-sage-50/50 p-6 rounded-lg">
+                  <p className="font-semibold text-gray-900 mb-3">You get:</p>
+                  <ul className="space-y-2">
                     {service.benefits.map((benefit, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <span className="mr-2">•</span>
+                      <li key={idx} className="text-gray-700 flex items-start">
+                        <span className="text-sage-600 mr-2">•</span>
                         <span>{benefit}</span>
                       </li>
                     ))}
@@ -238,90 +304,54 @@ const LandingPage = () => {
         </div>
       </section>
 
-      {/* Contact Section */}
-      <section id="contact" className="py-20 px-6">
-        <div className="max-w-3xl mx-auto">
-          <h3 className="text-4xl font-bold text-black mb-4 text-center">Let's Chat!</h3>
-          <p className="text-center text-gray-700 mb-12">
-            Curious whether we'd be a good fit? Let's start with a conversation. 
-            I'd love to explore working together. Please share a high-level summary of the company and project you need help with below. I'll email you back within 24 hrs to schedule an obligation-free consult.
+      {/* CV Section */}
+      <section id="cv" className="py-24 px-6 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-8">CV</h3>
+          <p className="text-gray-700 text-lg mb-8 leading-relaxed">
+            Download my full curriculum vitae to learn more about my background, experience, and qualifications.
           </p>
           
-          <form onSubmit={handleSubmit} className="space-y-6">
-            <div>
-              <label htmlFor="name" className="block text-sm font-medium text-black mb-2">
-                Name*
-              </label>
-              <Input
-                type="text"
-                id="name"
-                name="name"
-                value={formData.name}
-                onChange={handleChange}
-                required
-                className="w-full border-gray-300"
-                placeholder="Your Name"
-              />
-            </div>
-            
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-black mb-2">
-                Email*
-              </label>
-              <Input
-                type="email"
-                id="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                required
-                className="w-full border-gray-300"
-                placeholder="your.email@example.com"
-              />
-            </div>
-            
-            <div>
-              <label htmlFor="message" className="block text-sm font-medium text-black mb-2">
-                Message*
-              </label>
-              <Textarea
-                id="message"
-                name="message"
-                value={formData.message}
-                onChange={handleChange}
-                required
-                rows={6}
-                className="w-full border-gray-300"
-                placeholder="Share your message here..."
-              />
-            </div>
-            
+          <div className="inline-flex flex-col items-center bg-sage-50 p-12 rounded-lg border border-sage-100">
+            <FileText className="w-16 h-16 text-sage-600 mb-4" />
+            <h4 className="text-xl font-semibold text-gray-900 mb-2">Veronica Mirzincu</h4>
+            <p className="text-gray-600 mb-6">Freelance Marketing Strategist</p>
             <Button 
-              type="submit" 
-              className="w-full bg-black text-white hover:bg-gray-800 py-6 text-lg font-semibold"
+              onClick={handleDownloadCV}
+              className="bg-sage-600 hover:bg-sage-700 text-white px-8 py-6 text-lg font-semibold flex items-center gap-2"
             >
-              SEND MESSAGE
+              <Download size={20} />
+              Download CV (PDF)
             </Button>
-            
-            <p className="text-sm text-gray-500 text-center">
-              By submitting this form, I agree to the handling of my data as described in the privacy policy.
-            </p>
-          </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-24 px-6 bg-sage-50/30">
+        <div className="max-w-4xl mx-auto text-center">
+          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-8">Contact Me</h3>
+          <p className="text-gray-700 text-lg mb-12 leading-relaxed">
+            Curious whether we'd be a good fit? Let's start with a conversation.
+          </p>
+          
+          <div className="bg-white p-12 rounded-lg shadow-sm border border-sage-100 inline-block">
+            <Mail className="w-12 h-12 text-sage-600 mx-auto mb-4" />
+            <p className="text-gray-700 mb-4">Send me an email →</p>
+            <a 
+              href="mailto:veronica@example.com" 
+              className="text-2xl font-semibold text-sage-600 hover:text-sage-700 transition-colors"
+            >
+              veronica@example.com
+            </a>
+          </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-gray-50 py-8 px-6 border-t border-gray-200">
+      <footer className="bg-white py-8 px-6 border-t border-gray-200">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-gray-600 mb-4">© 2026 Veronica Mirzincu. All rights reserved.</p>
-          <div className="flex justify-center gap-6">
-            <a href="mailto:contact@veronicamirzincu.com" className="text-black hover:text-gray-600 transition-colors">
-              <Mail size={24} />
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-black hover:text-gray-600 transition-colors">
-              <Linkedin size={24} />
-            </a>
-          </div>
+          <p className="text-gray-600">© 2026 Veronica Mirzincu. All rights reserved.</p>
         </div>
       </footer>
     </div>
