@@ -1,113 +1,118 @@
 # Marketing Freelancing Portfolio - PRD
 
 ## Original Problem Statement
-Build a marketing freelancing portfolio landing page for Veronica Mirzincu:
-- Sage green minimalist color scheme (soft, calm, professional)
-- Serif fonts for headings (Crimson Text), sans-serif for body
-- Sections: Home, Case Studies, Services, CV (downloadable), Contact (email only)
-- No testimonials
-- All user-provided content preserved exactly as written
+Build a marketing freelancing portfolio for Veronica Mirzincu:
+- Pantone Cloud Dancer (#F0EDE5) as main color with white and soft grey
+- Clickable boxes for case studies and services with modal popups
+- Illustrations for home section numbered cards
+- Separate CV page with full content displayed
+- Professional images for all boxes
 
 ## User Information
 **Name:** Veronica Mirzincu
 **Specialization:** Brand strategy and digital marketing
 **Target Audience:** Small businesses seeking marketing clarity and strategic planning
 
-## Core Requirements
-
-### Design Requirements
-- Soft sage green color palette (#5d7a5d, #4a6347) with white and subtle grey
-- Serif typography (Crimson Text) for headings
-- Sans-serif for body text
-- Clean, minimalist design for clarity and calm
+## Design Requirements
+- Cloud Dancer (#F0EDE5) background with white and soft grey accents
+- Crimson Text serif for headings, sans-serif for body
+- Clickable box design with hover effects
+- Modal popups for detailed content
+- Professional marketing images
 - Responsive design
-- Smooth scrolling navigation
 
-### Content Sections
-1. **Header** - Fixed navigation: Home, Case Studies, Services, CV, Contact
+## Content Sections
+1. **Header** - Fixed navigation: Home, Case Studies, Services, CV (route), Contact
 2. **Home Section** 
-   - Headline: "I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan."
-   - 3 numbered cards with core services
-3. **Case Studies Section** - 4 detailed case studies:
+   - Main headline
+   - 3 numbered cards with illustrations
+3. **Case Studies Section** - 4 clickable boxes with images:
    - Brand strategy & messaging alignment
    - Content Strategy & Social Planning
-   - Campaign Strategy & Deployment (Webinar + Whitepaper)
-   - HubSpot Marketing, CRM & Reporting Optimisation
-   - Each with: Context, Problem, My role, Outcome, What's in for YOU?
-4. **Services Section** - 4 services:
+   - Campaign Strategy & Deployment
+   - HubSpot CRM & Reporting Optimisation
+   - Each opens modal with: Context, Problem, My role, Outcome, What's in for YOU
+4. **Services Section** - 4 clickable boxes with images:
    - Marketing Clarity Session
    - Marketing Strategy & Planning
    - One-off Project Support
    - CRM Setup & Management
-5. **CV Section** - Downloadable PDF with button
-6. **Contact Section** - Email display only (no form)
-7. **Footer** - Copyright notice
+   - Each opens modal with description and benefits
+5. **CV Page** - Separate route (/cv) with formatted CV content
+6. **Contact Section** - Email display
+7. **Footer**
 
 ## What's Been Implemented (December 2025)
 
-### ✅ Phase 2: Complete Restructure (Completed)
+### ✅ Phase 3: Final Design with Modals & CV Page (Completed)
 - **Date:** December 20, 2025
 
-- **Major Changes:**
-  - Removed: Hero images, testimonials, contact form
-  - Added: CV download section, email-only contact
-  - Restructured: All sections per user requirements
-  - Updated: Sage green color scheme throughout
-  - Typography: Crimson Text serif for headings
+- **Major Updates:**
+  - Cloud Dancer color (#F0EDE5) applied throughout
+  - Created Modal component for popups
+  - Case Studies: 4 boxes with professional images, click opens modal
+  - Services: 4 boxes with professional images, click opens modal
+  - Home cards: Added 3 illustrations (positioning, strategy, reporting)
+  - CV Page: Separate route at /cv with full formatted content
+  - Professional images from Pexels/Unsplash for all boxes
 
-- **Components:**
-  - Main landing page (`/app/frontend/src/pages/LandingPage.jsx`)
-  - Sage green color palette in tailwind.config.js
-  - Crimson Text font from Google Fonts
+- **Components Created:**
+  - Modal component (`/app/frontend/src/components/Modal.jsx`)
+  - CVPage component (`/app/frontend/src/pages/CVPage.jsx`)
+  - Updated LandingPage with boxes and modals
   
 - **Features:**
-  - Home section with 3 numbered service cards
-  - 4 detailed case studies with full content structure
-  - 4 services with "You get" benefits
-  - CV download button (opens PDF in new tab)
-  - Simple email contact display
-  - Smooth scroll navigation
-  - Minimalist sage green design
+  - Clickable case study boxes with hover effects
+  - Clickable service boxes with hover effects
+  - Modal popups with full case study/service details
+  - CV page with complete formatted content
+  - Illustrations on home section cards
+  - Cloud Dancer background for calm, professional feel
+  - Smooth transitions and animations
+
+- **Images Integrated:**
+  - 3 home section illustrations
+  - 4 case study images
+  - 4 service images
 
 - **Technical Stack:**
   - React 19.0.0
-  - Tailwind CSS with custom sage colors
-  - Crimson Text (Google Fonts) for headings
+  - React Router DOM for /cv route
+  - Tailwind CSS with Cloud Dancer color
+  - Crimson Text Google Font
+  - Modal component with backdrop blur
   - Lucide React icons
-  - Shadcn/ui Button component
 
 ## Prioritized Backlog
 
-### P0 Features (Not Yet Implemented)
-- [ ] Replace placeholder email (veronica@example.com) with actual email
+### P0 Features
+- [ ] Replace placeholder email with actual email address
 
-### P1 Features (Future Enhancements)
-- [ ] Add profile photo to home section
+### P1 Features  
+- [ ] Add loading states for images
+- [ ] SEO meta tags
 - [ ] Analytics integration
-- [ ] SEO optimization (meta tags, structured data)
-- [ ] Add more case studies as portfolio grows
-- [ ] Blog section for thought leadership
+- [ ] Mobile responsiveness testing
 
-### P2 Features (Nice to Have)
+### P2 Features
+- [ ] Add more case studies as portfolio grows
+- [ ] Print stylesheet for CV page
 - [ ] Dark mode toggle
-- [ ] Print-friendly CV view
-- [ ] Case study detail pages with expanded content
 - [ ] Animated transitions
-- [ ] LinkedIn badge/integration
 
 ## Next Action Items
-1. Update email address from placeholder to actual email
-2. Consider adding profile photo to home section
-3. Test CV download functionality
+1. Update email address placeholder
+2. Test all modals for proper content display
+3. Test CV page on mobile devices
 4. Add meta tags for SEO
-5. Test responsiveness on mobile devices
+5. Test image loading performance
 
 ## Notes
-- No backend required - fully static site
-- CV is hosted and downloaded from external URL
+- Fully static site, no backend required
+- All images from Pexels/Unsplash (royalty-free)
+- Modals close on ESC key or X button
+- CV page accessible via navigation button
 - All content preserved exactly as provided by user
-- No form submissions - email contact only
-- Testimonials removed per user request
 
 ---
 *Last Updated: December 20, 2025*
