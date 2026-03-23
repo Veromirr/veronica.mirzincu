@@ -287,29 +287,54 @@ const LandingPage = () => {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-24 px-6 bg-nordic-white">
+      <section id="services" className="py-32 px-6 bg-gradient-to-b from-nordic-white to-nordic-light">
         <div className="max-w-7xl mx-auto">
-          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-12 text-center">Services</h3>
+          <div className="text-center mb-16">
+            <h3 className="text-5xl font-serif font-bold text-nordic-dark mb-4">Services</h3>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Choose the support that fits your business needs
+            </p>
+          </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            {services.map((service) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {services.map((service, index) => (
               <div 
                 key={service.id}
-                className="bg-nordic-white p-6 rounded-lg border border-nordic-grey hover:shadow-md transition-shadow"
+                className={`p-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 ${
+                  index % 2 === 0 ? 'bg-white' : 'bg-nordic-sage/5'
+                } border-2 border-transparent hover:border-nordic-sage`}
               >
-                <h4 className="text-lg font-serif font-bold text-nordic-dark mb-4 leading-tight">
-                  {service.title}
-                </h4>
-                <ul className="space-y-2 text-sm">
-                  {service.benefits.map((benefit, idx) => (
-                    <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
-                      <span className="text-nordic-sage mr-2 mt-1">•</span>
-                      <span>{benefit}</span>
-                    </li>
-                  ))}
-                </ul>
+                <div className="flex items-start gap-4 mb-6">
+                  <div className="flex-shrink-0 w-12 h-12 bg-nordic-sage rounded-full flex items-center justify-center">
+                    <span className="text-white font-bold text-xl">{index + 1}</span>
+                  </div>
+                  <h4 className="text-2xl font-serif font-bold text-nordic-dark leading-tight pt-2">
+                    {service.title}
+                  </h4>
+                </div>
+                
+                <div className="ml-16">
+                  <p className="text-sm font-semibold text-nordic-sage mb-3 uppercase tracking-wide">What you get:</p>
+                  <ul className="space-y-3">
+                    {service.benefits.map((benefit, idx) => (
+                      <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
+                        <span className="text-nordic-sage mr-3 mt-1 text-lg">✓</span>
+                        <span className="text-base">{benefit}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             ))}
+          </div>
+          
+          <div className="text-center mt-12">
+            <a 
+              href="mailto:Veronicamirzincu@gmail.com"
+              className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-12 py-5 rounded-lg shadow-lg hover:shadow-xl transition-all text-lg"
+            >
+              Discuss your project
+            </a>
           </div>
         </div>
       </section>
