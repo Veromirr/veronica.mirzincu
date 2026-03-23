@@ -9,24 +9,6 @@ const LandingPage = () => {
   const [selectedCaseStudy, setSelectedCaseStudy] = useState(null);
   const [selectedService, setSelectedService] = useState(null);
 
-  const homeCards = [
-  {
-    number: '1.',
-    text: 'Building a clear positioning and consistent messaging of your product or services.',
-    image: 'https://images.pexels.com/photos/7661590/pexels-photo-7661590.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940'
-  },
-  {
-    number: '2.',
-    text: 'Developing a marketing strategy with a structured content plan.',
-    image: 'https://images.unsplash.com/photo-1533750349088-cd871a92f312?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtYXJrZXRpbmclMjBzdHJhdGVneXxlbnwwfHx8fDE3NzQwMTcxODB8MA&ixlib=rb-4.1.0&q=85'
-  },
-  {
-    number: '3.',
-    text: 'Producing simple marketing reporting that can be understood to show results.',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxhbmFseXRpY3MlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzc0MDE3MTgzfDA&ixlib=rb-4.1.0&q=85'
-  }];
-
-
   const caseStudies = [
   {
     id: 1,
@@ -217,27 +199,50 @@ const LandingPage = () => {
 
       {/* Home Section */}
       <section id="home" className="pt-32 pb-24 px-6 bg-nordic-white">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-16 leading-tight">
-            I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan.
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-20 text-center leading-tight">
+            Your marketing partner for strategy and branding.
           </h2>
           
-          <div className="mt-16 grid md:grid-cols-3 gap-8">
-            {homeCards.map((card, index) =>
-            <div key={index} className="bg-nordic-white p-8 rounded-lg shadow-sm border border-nordic-grey hover:shadow-md transition-shadow">
-                <div className="mb-4">
-                  <img
-                  src={card.image}
-                  alt={`Illustration ${card.number}`}
-                  className="w-24 h-24 mx-auto object-cover rounded-lg" />
-
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            {/* Left Column - Text Content */}
+            <div>
+              <p className="text-xl text-nordic-dark mb-8 leading-relaxed">
+                I am a marketing strategist who helps small businesses turn overwhelming marketing activities into one clear, focused plan:
+              </p>
+              
+              <div className="space-y-6">
+                <div className="flex items-start">
+                  <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">1.</span>
+                  <p className="text-gray-700 leading-relaxed">
+                    Building a clear positioning and consistent messaging of your product or services.
+                  </p>
                 </div>
-                <div className="text-nordic-sage font-bold text-lg mb-3">{card.number}</div>
-                <p className="text-gray-700 leading-relaxed">
-                  {card.text}
-                </p>
+                
+                <div className="flex items-start">
+                  <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">2.</span>
+                  <p className="text-gray-700 leading-relaxed">
+                    Developing a marketing strategy with a structured content plan.
+                  </p>
+                </div>
+                
+                <div className="flex items-start">
+                  <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">3.</span>
+                  <p className="text-gray-700 leading-relaxed">
+                    Producing simple marketing reporting that can be understood to show results.
+                  </p>
+                </div>
               </div>
-            )}
+            </div>
+            
+            {/* Right Column - Image */}
+            <div className="flex justify-center">
+              <img 
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" 
+                alt="Marketing Strategy"
+                className="w-full h-auto rounded-lg shadow-lg object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
