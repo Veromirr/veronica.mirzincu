@@ -327,15 +327,6 @@ const LandingPage = () => {
               </div>
             ))}
           </div>
-          
-          <div className="text-center mt-12">
-            <a 
-              href="mailto:Veronicamirzincu@gmail.com"
-              className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-12 py-5 rounded-lg shadow-lg hover:shadow-xl transition-all text-lg"
-            >
-              Discuss your project
-            </a>
-          </div>
         </div>
       </section>
 
