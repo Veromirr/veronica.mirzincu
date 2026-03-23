@@ -66,7 +66,14 @@ module.exports = {
                                 '800': '#334232',
                                 '900': '#2b372a',
                         },
-                        'cloud-dancer': '#F0EDE5'
+                        'cloud-dancer': '#F0EDE5',
+                        'nordic': {
+                                'white': '#FFFFFF',
+                                'light': '#F2F2F2',
+                                'grey': '#D9D9D9',
+                                'dark': '#222222',
+                                'sage': '#7BAE7F',
+                        }
                 },
                 keyframes: {
                         'accordion-down': {

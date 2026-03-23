@@ -200,31 +200,31 @@ const LandingPage = () => {
 
 
   return (
-    <div className="min-h-screen bg-cloud-dancer">
+    <div className="min-h-screen bg-nordic-light">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 border-b border-gray-200">
+      <header className="fixed top-0 left-0 right-0 bg-nordic-white/95 backdrop-blur-sm z-50 border-b border-nordic-grey">
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-bold text-gray-900">Veronica Mirzincu</h1>
+          <h1 className="text-xl font-bold text-nordic-dark">Veronica Mirzincu</h1>
           <nav className="flex gap-8">
-            <a href="#home" className="text-gray-700 hover:text-gray-900 transition-colors font-medium">Home</a>
-            <a href="#case-studies" className="text-gray-700 hover:text-gray-900 transition-colors font-medium">Case Studies</a>
-            <a href="#services" className="text-gray-700 hover:text-gray-900 transition-colors font-medium">Services</a>
-            <button onClick={() => navigate('/cv')} className="text-gray-700 hover:text-gray-900 transition-colors font-medium">Resume</button>
-            <a href="#contact" className="text-gray-700 hover:text-gray-900 transition-colors font-medium">Contact</a>
+            <a href="#home" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Home</a>
+            <a href="#case-studies" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Case Studies</a>
+            <a href="#services" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Services</a>
+            <button onClick={() => navigate('/cv')} className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Resume</button>
+            <a href="#contact" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Contact</a>
           </nav>
         </div>
       </header>
 
       {/* Home Section */}
-      <section id="home" className="pt-32 pb-24 px-6 bg-white">
+      <section id="home" className="pt-32 pb-24 px-6 bg-nordic-white">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-16 leading-tight">
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-16 leading-tight">
             I am a marketing strategist that help small businesses turn overwhelming marketing activities into one clear, focused plan.
           </h2>
           
           <div className="mt-16 grid md:grid-cols-3 gap-8">
             {homeCards.map((card, index) =>
-            <div key={index} className="bg-white p-8 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition-shadow">
+            <div key={index} className="bg-nordic-white p-8 rounded-lg shadow-sm border border-nordic-grey hover:shadow-md transition-shadow">
                 <div className="mb-4">
                   <img
                   src={card.image}
@@ -232,7 +232,7 @@ const LandingPage = () => {
                   className="w-24 h-24 mx-auto object-cover rounded-lg" />
 
                 </div>
-                <div className="text-gray-600 font-bold text-lg mb-3">{card.number}</div>
+                <div className="text-nordic-sage font-bold text-lg mb-3">{card.number}</div>
                 <p className="text-gray-700 leading-relaxed">
                   {card.text}
                 </p>
@@ -243,16 +243,16 @@ const LandingPage = () => {
       </section>
 
       {/* Case Studies Section */}
-      <section id="case-studies" className="py-24 px-6 bg-cloud-dancer">
+      <section id="case-studies" className="py-24 px-6 bg-nordic-light">
         <div className="max-w-6xl mx-auto">
-          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-16 text-center">Case Studies</h3>
+          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-16 text-center">Case Studies</h3>
           
           <div className="grid md:grid-cols-2 gap-8">
             {caseStudies.map((study) =>
             <div
               key={study.id}
               onClick={() => setSelectedCaseStudy(study)}
-              className="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200 hover:shadow-lg transition-all cursor-pointer group">
+              className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group">
 
                 <div className="h-48 overflow-hidden">
                   <img
@@ -262,7 +262,7 @@ const LandingPage = () => {
 
                 </div>
                 <div className="p-6">
-                  <h4 className="text-xl font-serif font-bold text-gray-900 mb-3 group-hover:text-gray-700 transition-colors">
+                  <h4 className="text-xl font-serif font-bold text-nordic-dark mb-3 group-hover:text-nordic-sage transition-colors">
                     {study.title}
                   </h4>
                   <p className="text-gray-600 text-sm">{study.shortDesc}</p>
@@ -274,16 +274,16 @@ const LandingPage = () => {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-24 px-6 bg-white">
+      <section id="services" className="py-24 px-6 bg-nordic-white">
         <div className="max-w-6xl mx-auto">
-          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-16 text-center">Services</h3>
+          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-16 text-center">Services</h3>
           
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service) =>
             <div
               key={service.id}
               onClick={() => setSelectedService(service)}
-              className="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-200 hover:shadow-lg transition-all cursor-pointer group">
+              className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group">
 
                 <div className="h-48 overflow-hidden">
                   <img
@@ -293,7 +293,7 @@ const LandingPage = () => {
 
                 </div>
                 <div className="p-6">
-                  <h4 className="text-xl font-serif font-bold text-gray-900 mb-3 group-hover:text-gray-700 transition-colors">
+                  <h4 className="text-xl font-serif font-bold text-nordic-dark mb-3 group-hover:text-nordic-sage transition-colors">
                     {service.title}
                   </h4>
                   <p className="text-gray-600 text-sm">{service.shortDesc}</p>
@@ -305,19 +305,19 @@ const LandingPage = () => {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 px-6 bg-cloud-dancer">
+      <section id="contact" className="py-24 px-6 bg-nordic-light">
         <div className="max-w-4xl mx-auto text-center">
-          <h3 className="text-4xl font-serif font-bold text-gray-900 mb-8">Contact Me</h3>
+          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-8">Contact Me</h3>
           <p className="text-gray-700 text-lg mb-12 leading-relaxed">
             Curious whether we'd be a good fit? Let's start with a conversation.
           </p>
           
-          <div className="bg-white p-12 rounded-lg shadow-sm border border-gray-200 inline-block">
-            <Mail className="w-12 h-12 text-gray-600 mx-auto mb-4" />
+          <div className="bg-nordic-white p-12 rounded-lg shadow-sm border border-nordic-grey inline-block">
+            <Mail className="w-12 h-12 text-nordic-sage mx-auto mb-4" />
             <p className="text-gray-700 mb-4">Send me an email →</p>
             <a
               href="mailto:veronica@example.com"
-              className="text-2xl font-semibold text-gray-900 hover:text-gray-700 transition-colors">Veronicamirzincu@gmail.com
+              className="text-2xl font-semibold text-nordic-dark hover:text-gray-700 transition-colors">Veronicamirzincu@gmail.com
 
 
             </a>
@@ -326,7 +326,7 @@ const LandingPage = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-white py-8 px-6 border-t border-gray-200">
+      <footer className="bg-nordic-white py-8 px-6 border-t border-nordic-grey">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-gray-600">© 2026 Veronica Mirzincu. All rights reserved.</p>
         </div>
@@ -341,16 +341,16 @@ const LandingPage = () => {
         {selectedCaseStudy &&
         <div className="space-y-6">
             <div>
-              <h5 className="font-semibold text-gray-900 mb-2">Context:</h5>
+              <h5 className="font-semibold text-nordic-dark mb-2">Context:</h5>
               <p className="text-gray-700 leading-relaxed">{selectedCaseStudy.context}</p>
             </div>
             
             <div>
-              <h5 className="font-semibold text-gray-900 mb-2">Problem:</h5>
+              <h5 className="font-semibold text-nordic-dark mb-2">Problem:</h5>
               <ul className="space-y-2">
                 {selectedCaseStudy.problem.map((item, idx) =>
               <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-gray-600 mr-2">•</span>
+                    <span className="text-nordic-sage mr-2">•</span>
                     <span>{item}</span>
                   </li>
               )}
@@ -358,12 +358,12 @@ const LandingPage = () => {
             </div>
             
             <div>
-              <h5 className="font-semibold text-gray-900 mb-2">My role:</h5>
+              <h5 className="font-semibold text-nordic-dark mb-2">My role:</h5>
               <p className="text-gray-700 leading-relaxed mb-3">{selectedCaseStudy.role}</p>
               <ul className="space-y-2">
                 {selectedCaseStudy.actions.map((action, idx) =>
               <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-gray-600 mr-2">•</span>
+                    <span className="text-nordic-sage mr-2">•</span>
                     <span>{action}</span>
                   </li>
               )}
@@ -371,23 +371,23 @@ const LandingPage = () => {
             </div>
             
             <div>
-              <h5 className="font-semibold text-gray-900 mb-2">Outcome:</h5>
+              <h5 className="font-semibold text-nordic-dark mb-2">Outcome:</h5>
               <ul className="space-y-2">
                 {selectedCaseStudy.outcome.map((item, idx) =>
               <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-gray-600 mr-2">•</span>
+                    <span className="text-nordic-sage mr-2">•</span>
                     <span>{item}</span>
                   </li>
               )}
               </ul>
             </div>
             
-            <div className="bg-cloud-dancer p-6 rounded-lg">
-              <h5 className="font-semibold text-gray-900 mb-3">What's in for YOU?</h5>
+            <div className="bg-nordic-light p-6 rounded-lg">
+              <h5 className="font-semibold text-nordic-dark mb-3">What's in for YOU?</h5>
               <ul className="space-y-2">
                 {selectedCaseStudy.benefits.map((benefit, idx) =>
               <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-gray-600 mr-2">•</span>
+                    <span className="text-nordic-sage mr-2">•</span>
                     <span>{benefit}</span>
                   </li>
               )}
@@ -407,12 +407,12 @@ const LandingPage = () => {
         <div className="space-y-6">
             <p className="text-gray-700 leading-relaxed text-lg">{selectedService.description}</p>
             
-            <div className="bg-cloud-dancer p-6 rounded-lg">
-              <p className="font-semibold text-gray-900 mb-3">You get:</p>
+            <div className="bg-nordic-light p-6 rounded-lg">
+              <p className="font-semibold text-nordic-dark mb-3">You get:</p>
               <ul className="space-y-2">
                 {selectedService.benefits.map((benefit, idx) =>
               <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-gray-600 mr-2">•</span>
+                    <span className="text-nordic-sage mr-2">•</span>
                     <span>{benefit}</span>
                   </li>
               )}
