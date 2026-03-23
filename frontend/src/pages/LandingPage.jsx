@@ -7,7 +7,6 @@ import Modal from '../components/Modal';
 const LandingPage = () => {
   const navigate = useNavigate();
   const [selectedCaseStudy, setSelectedCaseStudy] = useState(null);
-  const [selectedService, setSelectedService] = useState(null);
 
   const caseStudies = [
   {
@@ -254,6 +253,32 @@ const LandingPage = () => {
               Let's chat
             </a>
           </div>
+          
+          {/* Services Section - Integrated in Home */}
+          <div className="mt-24">
+            <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-12 text-center">Services</h3>
+            
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+              {services.map((service) => (
+                <div 
+                  key={service.id}
+                  className="bg-nordic-white p-6 rounded-lg border border-nordic-grey hover:shadow-md transition-shadow"
+                >
+                  <h4 className="text-lg font-serif font-bold text-nordic-dark mb-4 leading-tight">
+                    {service.title}
+                  </h4>
+                  <ul className="space-y-2 text-sm">
+                    {service.benefits.map((benefit, idx) => (
+                      <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
+                        <span className="text-nordic-sage mr-2 mt-1">•</span>
+                        <span>{benefit}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -283,37 +308,6 @@ const LandingPage = () => {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Services Section */}
-      <section id="services" className="py-24 px-6 bg-nordic-white">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-16 text-center">Services</h3>
-          
-          <div className="grid md:grid-cols-2 gap-8">
-            {services.map((service) =>
-            <div
-              key={service.id}
-              onClick={() => setSelectedService(service)}
-              className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group">
-
-                <div className="h-48 overflow-hidden">
-                  <img
-                  src={service.image}
-                  alt={service.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-
-                </div>
-                <div className="p-6">
-                  <h4 className="text-xl font-serif font-bold text-nordic-dark mb-3 group-hover:text-nordic-sage transition-colors">
-                    {service.title}
-                  </h4>
-                  <p className="text-gray-600 text-sm">{service.shortDesc}</p>
-                </div>
-              </div>
-            )}
           </div>
         </div>
       </section>
@@ -413,32 +407,8 @@ const LandingPage = () => {
         }
       </Modal>
 
-      {/* Service Modal */}
-      <Modal
-        isOpen={!!selectedService}
-        onClose={() => setSelectedService(null)}
-        title={selectedService?.title || ''}>
-
-        {selectedService &&
-        <div className="space-y-6">
-            <p className="text-gray-700 leading-relaxed text-lg">{selectedService.description}</p>
-            
-            <div className="bg-nordic-light p-6 rounded-lg">
-              <p className="font-semibold text-nordic-dark mb-3">You get:</p>
-              <ul className="space-y-2">
-                {selectedService.benefits.map((benefit, idx) =>
-              <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-nordic-sage mr-2">•</span>
-                    <span>{benefit}</span>
-                  </li>
-              )}
-              </ul>
-            </div>
-          </div>
-        }
-      </Modal>
-    </div>);
-
+    </div>
+  );
 };
 
 export default LandingPage;
