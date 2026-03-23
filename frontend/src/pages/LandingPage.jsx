@@ -253,32 +253,6 @@ const LandingPage = () => {
               Let's chat
             </a>
           </div>
-          
-          {/* Services Section - Integrated in Home */}
-          <div className="mt-24">
-            <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-12 text-center">Services</h3>
-            
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-              {services.map((service) => (
-                <div 
-                  key={service.id}
-                  className="bg-nordic-white p-6 rounded-lg border border-nordic-grey hover:shadow-md transition-shadow"
-                >
-                  <h4 className="text-lg font-serif font-bold text-nordic-dark mb-4 leading-tight">
-                    {service.title}
-                  </h4>
-                  <ul className="space-y-2 text-sm">
-                    {service.benefits.map((benefit, idx) => (
-                      <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
-                        <span className="text-nordic-sage mr-2 mt-1">•</span>
-                        <span>{benefit}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
@@ -306,6 +280,34 @@ const LandingPage = () => {
                     {study.title}
                   </h4>
                 </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="services" className="py-24 px-6 bg-nordic-white">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-12 text-center">Services</h3>
+          
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            {services.map((service) => (
+              <div 
+                key={service.id}
+                className="bg-nordic-white p-6 rounded-lg border border-nordic-grey hover:shadow-md transition-shadow"
+              >
+                <h4 className="text-lg font-serif font-bold text-nordic-dark mb-4 leading-tight">
+                  {service.title}
+                </h4>
+                <ul className="space-y-2 text-sm">
+                  {service.benefits.map((benefit, idx) => (
+                    <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
+                      <span className="text-nordic-sage mr-2 mt-1">•</span>
+                      <span>{benefit}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
