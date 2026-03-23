@@ -204,9 +204,9 @@ const LandingPage = () => {
             Your marketing partner for strategy and branding.
           </h2>
           
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-16 items-center mb-12">
             {/* Left Column - Text Content */}
-            <div>
+            <div className="max-w-xl">
               <p className="text-xl text-nordic-dark mb-8 leading-relaxed">
                 I am a marketing strategist who helps small businesses turn overwhelming marketing activities into one clear, focused plan:
               </p>
@@ -214,21 +214,21 @@ const LandingPage = () => {
               <div className="space-y-6">
                 <div className="flex items-start">
                   <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">1.</span>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 text-lg leading-relaxed">
                     Building a clear positioning and consistent messaging of your product or services.
                   </p>
                 </div>
                 
                 <div className="flex items-start">
                   <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">2.</span>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 text-lg leading-relaxed">
                     Developing a marketing strategy with a structured content plan.
                   </p>
                 </div>
                 
                 <div className="flex items-start">
                   <span className="text-nordic-sage font-bold text-lg mr-4 mt-1">3.</span>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 text-lg leading-relaxed">
                     Producing simple marketing reporting that can be understood to show results.
                   </p>
                 </div>
@@ -243,6 +243,16 @@ const LandingPage = () => {
                 className="w-full h-auto rounded-lg shadow-lg object-cover"
               />
             </div>
+          </div>
+          
+          {/* CTA Button */}
+          <div className="text-center">
+            <a 
+              href="mailto:Veronicamirzincu@gmail.com"
+              className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-10 py-4 rounded-lg shadow-md hover:shadow-lg transition-all text-lg"
+            >
+              Let's chat
+            </a>
           </div>
         </div>
       </section>
