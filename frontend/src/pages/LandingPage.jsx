@@ -259,31 +259,30 @@ const LandingPage = () => {
 
       {/* Case Studies Section */}
       <section id="case-studies" className="py-24 px-6 bg-nordic-light">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-16 text-center">Case Studies</h3>
           
-          <div className="grid md:grid-cols-2 gap-8">
-            {caseStudies.map((study) =>
-            <div
-              key={study.id}
-              onClick={() => setSelectedCaseStudy(study)}
-              className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group">
-
-                <div className="h-48 overflow-hidden">
-                  <img
-                  src={study.image}
-                  alt={study.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            {caseStudies.map((study) => (
+              <div 
+                key={study.id} 
+                onClick={() => setSelectedCaseStudy(study)}
+                className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group"
+              >
+                <div className="h-40 overflow-hidden">
+                  <img 
+                    src={study.image} 
+                    alt={study.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
                 </div>
-                <div className="p-6">
-                  <h4 className="text-xl font-serif font-bold text-nordic-dark mb-3 group-hover:text-nordic-sage transition-colors">
+                <div className="p-4">
+                  <h4 className="text-base font-serif font-bold text-nordic-dark group-hover:text-nordic-sage transition-colors leading-tight">
                     {study.title}
                   </h4>
-                  <p className="text-gray-600 text-sm">{study.shortDesc}</p>
                 </div>
               </div>
-            )}
+            ))}
           </div>
         </div>
       </section>
