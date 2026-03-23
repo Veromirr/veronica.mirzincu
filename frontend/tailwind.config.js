@@ -74,6 +74,14 @@ module.exports = {
                                 'dark': '#222222',
                                 'sage': '#7BAE7F',
                         }
+                        ,
+                        'quiet': {
+                                'charcoal': '#2C2F33',
+                                'off-white': '#F7F6F3',
+                                'neutral': '#D6D2C8',
+                                'steel': '#8A8F98',
+                                'sage': '#6E7F6A',
+                        }
                 },
                 keyframes: {
                         'accordion-down': {

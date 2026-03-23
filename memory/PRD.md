@@ -1,42 +1,41 @@
 # Marketing Freelancing Portfolio - PRD
 
-## Design Palette: Nordic Minimal
-- **#FFFFFF** - Pure white (cards, backgrounds)
-- **#F2F2F2** - Very light grey (alternating sections)
-- **#D9D9D9** - Light grey (borders)
-- **#222222** - Dark charcoal (text)
-- **#7BAE7F** - Muted sage (accents, hover states, icons)
+## Design Palette: Quiet Authority
+- **#2C2F33** - Softened charcoal (main text, not harsh black)
+- **#F7F6F3** - Warm off-white (card backgrounds)
+- **#D6D2C8** - Calm neutral (alternating sections)
+- **#8A8F98** - Muted steel (borders, secondary elements)
+- **#6E7F6A** - Grounded sage (accents, prominently in contact section)
 
-**Design Philosophy:** Calm, nature-aligned clarity with Scandinavian simplicity
+**Design Philosophy:** Sophisticated warmth with quiet authority
 
 ## Current Implementation (December 2025)
 
-### ✅ Complete Portfolio with Nordic Minimal Palette
-- **Home Section:** 3 numbered cards with illustrations, muted sage accents
-- **Case Studies:** 4 clickable boxes with professional images → modal popups
-- **Services:** 4 clickable boxes with professional images → modal popups  
-- **Resume/CV Page:** Separate route with formatted CV content
-- **Contact:** Email display with muted sage icon
-- **Colors:** Nordic Minimal palette throughout
-- **Typography:** Crimson Text serif for headings
+### ✅ Portfolio with Quiet Authority Palette
+- **Home Section:** 3 numbered cards with illustrations, grounded sage numbers
+- **Case Studies:** 4 clickable boxes → modal popups
+- **Services:** 4 clickable boxes → modal popups  
+- **Resume/CV Page:** Separate route with formatted CV
+- **Contact Section:** Enhanced with grounded sage
+  - Sage border on contact card
+  - Sage circular background for mail icon
+  - Sage email link color
+  - Subtle sage background tint
+- **Typography:** Crimson Text serif for headings, softened charcoal text
 
 ### Technical Features
 - React 19.0.0 with React Router
 - Modal components with backdrop blur
-- Hover effects: muted sage transitions
-- Professional images from Pexels/Unsplash
+- Hover effects with grounded sage
+- Professional images
 - Responsive design
-- Smooth scrolling navigation
 
-### User Updates
-- Navigation: "CV" → "Resume"
-- Email: Updated to Veronicamirzincu@gmail.com
-
-## Notes
-- Fully static site
-- Scandinavian-inspired minimalist design
-- Nature-aligned color palette
-- All content preserved as provided
+### Color Psychology
+The Quiet Authority palette conveys:
+- **Warm off-white:** Approachable yet professional
+- **Softened charcoal:** Authority without harshness
+- **Grounded sage:** Nature-aligned, trustworthy expertise
+- **Calm neutral:** Sophisticated backdrop
 
 ---
 *Last Updated: December 20, 2025*

@@ -18,9 +18,9 @@ const Modal = ({ isOpen, onClose, children, title }) => {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
-      <div className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-nordic-white rounded-lg shadow-2xl">
-        <div className="sticky top-0 bg-nordic-white border-b border-nordic-grey px-6 py-4 flex justify-between items-center">
-          <h3 className="text-2xl font-serif font-bold text-nordic-dark">{title}</h3>
+      <div className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-quiet-off-white rounded-lg shadow-2xl">
+        <div className="sticky top-0 bg-quiet-off-white border-b border-quiet-steel px-6 py-4 flex justify-between items-center">
+          <h3 className="text-2xl font-serif font-bold text-quiet-charcoal">{title}</h3>
           <Button
             onClick={onClose}
             variant="ghost"
