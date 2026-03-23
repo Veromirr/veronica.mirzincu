@@ -19,7 +19,7 @@ const CVPage = () => {
             <ArrowLeft size={20} />
             Back to Portfolio
           </Button>
-          <h1 className="text-xl font-bold text-quiet-charcoal">Curriculum Vitae</h1>
+          <h1 className="text-xl font-bold text-nordic-dark">Curriculum Vitae</h1>
           <div className="w-32"></div>
         </div>
       </header>
@@ -29,7 +29,7 @@ const CVPage = () => {
         <div className="max-w-4xl mx-auto bg-white">
           {/* Header Section */}
           <div className="mb-8">
-            <h1 className="text-4xl font-bold text-quiet-charcoal mb-2">VERONICA MIRZINCU</h1>
+            <h1 className="text-4xl font-bold text-nordic-dark mb-2">VERONICA MIRZINCU</h1>
             <h2 className="text-xl text-gray-700 font-semibold mb-6">FREELANCE MARKETING STRATEGIST</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-gray-600">
@@ -56,7 +56,7 @@ const CVPage = () => {
 
           {/* Profile Section */}
           <section className="mb-8">
-            <h3 className="text-xl font-bold text-quiet-charcoal mb-3 uppercase">Profile</h3>
+            <h3 className="text-xl font-bold text-nordic-dark mb-3 uppercase">Profile</h3>
             <p className="text-gray-700 leading-relaxed">
               A marketing strategist with a strong commercial drive and a track record of delivering measurable growth 
               through data-informed strategies and targeted campaigns. Experienced in coordinating cross-functional teams, 
@@ -70,11 +70,11 @@ const CVPage = () => {
 
           {/* Education Section */}
           <section className="mb-8">
-            <h3 className="text-xl font-bold text-quiet-charcoal mb-4 uppercase">Education</h3>
+            <h3 className="text-xl font-bold text-nordic-dark mb-4 uppercase">Education</h3>
             
             <div className="mb-4">
               <div className="flex justify-between items-start mb-1">
-                <h4 className="font-semibold text-quiet-charcoal">MSc Strategic Marketing</h4>
+                <h4 className="font-semibold text-nordic-dark">MSc Strategic Marketing</h4>
                 <span className="text-sm text-gray-600">2020 - 2021</span>
               </div>
               <p className="text-gray-700">Imperial College Business School, London</p>
@@ -83,7 +83,7 @@ const CVPage = () => {
 
             <div className="mb-4">
               <div className="flex justify-between items-start mb-1">
-                <h4 className="font-semibold text-quiet-charcoal">BSc Business Management</h4>
+                <h4 className="font-semibold text-nordic-dark">BSc Business Management</h4>
                 <span className="text-sm text-gray-600">2017 - 2020</span>
               </div>
               <p className="text-gray-700">King's College London</p>
@@ -95,7 +95,7 @@ const CVPage = () => {
 
           {/* Skills Section */}
           <section className="mb-8">
-            <h3 className="text-xl font-bold text-quiet-charcoal mb-3 uppercase">Skills</h3>
+            <h3 className="text-xl font-bold text-nordic-dark mb-3 uppercase">Skills</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <ul className="space-y-2 text-gray-700">
                 <li>• Content Strategy & Planning</li>
@@ -116,7 +116,7 @@ const CVPage = () => {
 
           {/* Languages Section */}
           <section className="mb-8">
-            <h3 className="text-xl font-bold text-quiet-charcoal mb-3 uppercase">Languages</h3>
+            <h3 className="text-xl font-bold text-nordic-dark mb-3 uppercase">Languages</h3>
             <div className="grid grid-cols-2 gap-3 text-gray-700">
               <div>
                 <span className="font-semibold">English:</span> Native/Fluent
@@ -137,13 +137,13 @@ const CVPage = () => {
 
           {/* Work Experience Section */}
           <section className="mb-8">
-            <h3 className="text-xl font-bold text-quiet-charcoal mb-4 uppercase">Work Experience</h3>
+            <h3 className="text-xl font-bold text-nordic-dark mb-4 uppercase">Work Experience</h3>
 
             {/* Job 1 */}
             <div className="mb-6">
               <div className="flex justify-between items-start mb-2">
                 <div>
-                  <h4 className="font-bold text-quiet-charcoal">Marketing and Business Development Coordinator</h4>
+                  <h4 className="font-bold text-nordic-dark">Marketing and Business Development Coordinator</h4>
                   <p className="text-gray-700">BIOSCRIPT GROUP | London, UK</p>
                 </div>
                 <span className="text-sm text-gray-600">Jan 2022 - Present</span>
@@ -162,7 +162,7 @@ const CVPage = () => {
             <div className="mb-6">
               <div className="flex justify-between items-start mb-2">
                 <div>
-                  <h4 className="font-bold text-quiet-charcoal">Customer Success Specialist</h4>
+                  <h4 className="font-bold text-nordic-dark">Customer Success Specialist</h4>
                   <p className="text-gray-700">SALIENT BIOSCIENCE | Remote</p>
                 </div>
                 <span className="text-sm text-gray-600">Jun 2021 - Dec 2021</span>
@@ -178,7 +178,7 @@ const CVPage = () => {
             <div className="mb-6">
               <div className="flex justify-between items-start mb-2">
                 <div>
-                  <h4 className="font-bold text-quiet-charcoal">Executive Receptionist</h4>
+                  <h4 className="font-bold text-nordic-dark">Executive Receptionist</h4>
                   <p className="text-gray-700">J.P. MORGAN | London, UK</p>
                 </div>
                 <span className="text-sm text-gray-600">Jul 2019 - Aug 2020</span>
