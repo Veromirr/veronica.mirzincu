@@ -13,7 +13,7 @@ const LandingPage = () => {
     id: 1,
     title: 'Brand strategy & messaging alignment',
     shortDesc: 'A defined brand strategy with clear positioning and consistent messaging across all channels.',
-    image: 'https://images.pexels.com/photos/7688466/pexels-photo-7688466.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+    image: 'https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/v3yxxfyp_Brand%20strategy%201.jpg',
     context: 'The business X is operating in a complex, regulated environment. The brand had evolved organically, resulting in inconsistent messaging and an unclear marketing position.',
     problem: [
     'Inconsistent brand messaging across channels',
@@ -42,7 +42,7 @@ const LandingPage = () => {
     id: 2,
     title: 'Content Strategy & Social Planning',
     shortDesc: '40% follower growth and 52% increase in high-quality leads YoY through structured content planning.',
-    image: 'https://images.pexels.com/photos/7668396/pexels-photo-7668396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+    image: 'https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/cpjh10h4_content%20strategy%202.jpg',
     context: 'Marketing activity was ongoing but lacked a clear, long-term content strategy. Messaging varied across channels and did not consistently support business priorities.',
     problem: [
     'No structured content or social strategy',
@@ -71,7 +71,7 @@ const LandingPage = () => {
     id: 3,
     title: 'Campaign Strategy & Deployment',
     shortDesc: '80% webinar attendance rate and 50% increase in high-quality leads through integrated campaigns.',
-    image: 'https://images.pexels.com/photos/7013907/pexels-photo-7013907.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+    image: 'https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/5yjqosiu_campaign%20strategy%203.jpg',
     context: 'A thematic campaign was required to demonstrate specialist expertise and thought leadership, centred around a webinar and supporting whitepaper.',
     problem: [
     'Need to clearly demonstrate specialist capabilities',
@@ -101,7 +101,7 @@ const LandingPage = () => {
     id: 4,
     title: 'HubSpot CRM & Reporting Optimisation',
     shortDesc: 'Structured CRM and clear sales pipeline with improved reporting and cross-team alignment.',
-    image: 'https://images.pexels.com/photos/39559/ipad-mockup-apple-business-39559.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+    image: 'https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/rjmip46p_hubspot%20CRM%204.jpg',
     context: 'The business was using HubSpot, but CRM and pipeline structure were inconsistent, limiting visibility into performance and impacting business development reporting.',
     problem: [
     'Disorganised CRM and unclear sales funnel stages',
