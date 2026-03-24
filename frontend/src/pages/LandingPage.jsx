@@ -238,7 +238,7 @@ const LandingPage = () => {
             <div className="flex justify-center">
               <div className="h-full flex items-stretch">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80"
+                  src="https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/zqqn7i99_IMG_2296.JPG"
                   alt="Marketing Professional"
                   className="w-full max-w-md object-cover object-center !rounded-t-lg !rounded-b-lg !rounded-l-lg !rounded-r-lg shadow-lg"
                   style={{ height: '100%', minHeight: '100%' }} />
