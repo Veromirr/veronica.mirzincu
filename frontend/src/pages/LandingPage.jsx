@@ -199,20 +199,11 @@ const LandingPage = () => {
       {/* Home Section */}
       <section id="home" className="pt-32 pb-24 px-6 bg-nordic-white">
         <div className="max-w-6xl mx-auto">
-          {/* Headline Container */}
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-6 leading-tight">
-              Your marketing partner for strategy and branding.
-            </h2>
-            {/* Decorative Separator */}
-            <div className="flex items-center justify-center gap-4 mt-8">
-              <div className="w-16 h-1 bg-nordic-sage rounded-full"></div>
-              <div className="w-3 h-3 bg-nordic-sage rounded-full"></div>
-              <div className="w-16 h-1 bg-nordic-sage rounded-full"></div>
-            </div>
-          </div>
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-20 text-center leading-tight">
+            Your marketing partner for strategy and branding.
+          </h2>
           
-          <div className="grid md:grid-cols-2 gap-16 items-center mb-12 mt-20">
+          <div className="grid md:grid-cols-2 gap-16 items-start mb-12">
             {/* Left Column - Text Content */}
             <div className="max-w-xl">
               <p className="text-xl text-nordic-dark mb-8 leading-relaxed">
@@ -244,12 +235,15 @@ const LandingPage = () => {
             </div>
             
             {/* Right Column - Image */}
-            <div className="flex justify-center items-start">
-              <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80" 
-                alt="Marketing Professional"
-                className="w-full max-w-md h-auto rounded-lg shadow-lg object-cover"
-              />
+            <div className="flex justify-center">
+              <div className="h-full flex items-stretch">
+                <img 
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80" 
+                  alt="Marketing Professional"
+                  className="w-full max-w-md rounded-lg shadow-lg object-cover object-center"
+                  style={{ height: '100%', minHeight: '100%' }}
+                />
+              </div>
             </div>
           </div>
           
