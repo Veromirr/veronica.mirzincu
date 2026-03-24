@@ -235,11 +235,11 @@ const LandingPage = () => {
             </div>
             
             {/* Right Column - Image */}
-            <div className="flex justify-center">
+            <div className="flex justify-center items-start">
               <img 
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" 
-                alt="Marketing Strategy"
-                className="w-full h-auto rounded-lg shadow-lg object-cover"
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80" 
+                alt="Marketing Professional"
+                className="w-full max-w-md h-auto rounded-lg shadow-lg object-cover"
               />
             </div>
           </div>
