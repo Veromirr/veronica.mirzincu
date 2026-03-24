@@ -199,8 +199,8 @@ const LandingPage = () => {
       {/* Home Section */}
       <section id="home" className="pt-32 pb-24 px-6 bg-nordic-white">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-20 text-center leading-tight">
-            Your marketing partner for strategy and branding.
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-20 text-center leading-tight">Your marketing partner for strategy and branding
+
           </h2>
           
           <div className="grid md:grid-cols-2 gap-16 items-start mb-12">
@@ -237,22 +237,22 @@ const LandingPage = () => {
             {/* Right Column - Image */}
             <div className="flex justify-center">
               <div className="h-full flex items-stretch">
-                <img 
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80" 
+                <img
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=900&fit=crop&q=80"
                   alt="Marketing Professional"
-                  className="w-full max-w-md rounded-lg shadow-lg object-cover object-center"
-                  style={{ height: '100%', minHeight: '100%' }}
-                />
+                  className="w-full max-w-md object-cover object-center !rounded-t-lg !rounded-b-lg !rounded-l-lg !rounded-r-lg shadow-lg"
+                  style={{ height: '100%', minHeight: '100%' }} />
+
               </div>
             </div>
           </div>
           
           {/* CTA Button */}
           <div className="text-center">
-            <a 
+            <a
               href="mailto:Veronicamirzincu@gmail.com"
-              className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-10 py-4 rounded-lg shadow-md hover:shadow-lg transition-all text-lg"
-            >
+              className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-10 py-4 rounded-lg shadow-md hover:shadow-lg transition-all text-lg">
+
               Let's chat
             </a>
           </div>
@@ -265,18 +265,18 @@ const LandingPage = () => {
           <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-16 text-center">Case Studies</h3>
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            {caseStudies.map((study) => (
-              <div 
-                key={study.id} 
-                onClick={() => setSelectedCaseStudy(study)}
-                className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group"
-              >
+            {caseStudies.map((study) =>
+            <div
+              key={study.id}
+              onClick={() => setSelectedCaseStudy(study)}
+              className="bg-nordic-white rounded-lg overflow-hidden shadow-sm border border-nordic-grey hover:shadow-lg transition-all cursor-pointer group">
+
                 <div className="h-40 overflow-hidden">
-                  <img 
-                    src={study.image} 
-                    alt={study.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
+                  <img
+                  src={study.image}
+                  alt={study.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+
                 </div>
                 <div className="p-4">
                   <h4 className="text-base font-serif font-bold text-nordic-dark group-hover:text-nordic-sage transition-colors leading-tight">
@@ -284,7 +284,7 @@ const LandingPage = () => {
                   </h4>
                 </div>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -294,19 +294,19 @@ const LandingPage = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h3 className="text-5xl font-serif font-bold text-nordic-dark mb-4">Services</h3>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Choose the support that fits your business needs
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">Choose the support that fits your business need
+
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {services.map((service, index) => (
-              <div 
-                key={service.id}
-                className={`p-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 ${
-                  index % 2 === 0 ? 'bg-white' : 'bg-nordic-sage/5'
-                } border-2 border-transparent hover:border-nordic-sage`}
-              >
+            {services.map((service, index) =>
+            <div
+              key={service.id}
+              className={`p-8 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 ${
+              index % 2 === 0 ? 'bg-white' : 'bg-nordic-sage/5'} border-2 border-transparent hover:border-nordic-sage`
+              }>
+
                 <div className="flex items-start gap-4 mb-6">
                   <div className="flex-shrink-0 w-12 h-12 bg-nordic-sage rounded-full flex items-center justify-center">
                     <span className="text-white font-bold text-xl">{index + 1}</span>
@@ -319,16 +319,16 @@ const LandingPage = () => {
                 <div className="ml-16">
                   <p className="text-sm font-semibold text-nordic-sage mb-3 uppercase tracking-wide">What you get:</p>
                   <ul className="space-y-3">
-                    {service.benefits.map((benefit, idx) => (
-                      <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
+                    {service.benefits.map((benefit, idx) =>
+                  <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
                         <span className="text-nordic-sage mr-3 mt-1 text-lg">✓</span>
                         <span className="text-base">{benefit}</span>
                       </li>
-                    ))}
+                  )}
                   </ul>
                 </div>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -348,7 +348,7 @@ const LandingPage = () => {
             <p className="text-gray-600 text-sm uppercase tracking-wide mb-3">Send me an email →</p>
             <a
               href="mailto:Veronicamirzincu@gmail.com"
-              className="text-2xl font-semibold text-nordic-dark hover:text-nordic-sage transition-colors">Veronicamirzincu@gmail.com
+              className="text-2xl font-semibold text-nordic-dark hover:text-nordic-sage transition-colors">veronicamirzincu@gmail.com
 
 
             </a>
@@ -360,14 +360,14 @@ const LandingPage = () => {
       <footer className="bg-nordic-white py-8 px-6 border-t border-nordic-grey">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center gap-4">
-            <a 
-              href="https://linkedin.com/in/veronicamirzincu" 
-              target="_blank" 
+            <a
+              href="https://linkedin.com/in/veronicamirzincu"
+              target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-nordic-sage hover:text-nordic-dark transition-colors"
-            >
+              className="flex items-center gap-2 text-nordic-sage hover:text-nordic-dark transition-colors">
+
               <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
               </svg>
               <span className="font-medium">linkedin.com/in/veronicamirzincu</span>
             </a>
@@ -380,10 +380,10 @@ const LandingPage = () => {
       <Modal
         isOpen={!!selectedCaseStudy}
         onClose={() => setSelectedCaseStudy(null)}
-        title={selectedCaseStudy?.title || ''}
-      >
-        {selectedCaseStudy && (
-          <div className="space-y-6">
+        title={selectedCaseStudy?.title || ''}>
+
+        {selectedCaseStudy &&
+        <div className="space-y-6">
             <div>
               <h5 className="font-semibold text-nordic-dark mb-2">Context:</h5>
               <p className="text-gray-700 leading-relaxed">{selectedCaseStudy.context}</p>
@@ -392,12 +392,12 @@ const LandingPage = () => {
             <div>
               <h5 className="font-semibold text-nordic-dark mb-2">Problem:</h5>
               <ul className="space-y-2">
-                {selectedCaseStudy.problem.map((item, idx) => (
-                  <li key={idx} className="text-gray-700 flex items-start">
+                {selectedCaseStudy.problem.map((item, idx) =>
+              <li key={idx} className="text-gray-700 flex items-start">
                     <span className="text-nordic-sage mr-2">•</span>
                     <span>{item}</span>
                   </li>
-                ))}
+              )}
               </ul>
             </div>
             
@@ -405,44 +405,44 @@ const LandingPage = () => {
               <h5 className="font-semibold text-nordic-dark mb-2">My role:</h5>
               <p className="text-gray-700 leading-relaxed mb-3">{selectedCaseStudy.role}</p>
               <ul className="space-y-2">
-                {selectedCaseStudy.actions.map((action, idx) => (
-                  <li key={idx} className="text-gray-700 flex items-start">
+                {selectedCaseStudy.actions.map((action, idx) =>
+              <li key={idx} className="text-gray-700 flex items-start">
                     <span className="text-nordic-sage mr-2">•</span>
                     <span>{action}</span>
                   </li>
-                ))}
+              )}
               </ul>
             </div>
             
             <div>
               <h5 className="font-semibold text-nordic-dark mb-2">Outcome:</h5>
               <ul className="space-y-2">
-                {selectedCaseStudy.outcome.map((item, idx) => (
-                  <li key={idx} className="text-gray-700 flex items-start">
+                {selectedCaseStudy.outcome.map((item, idx) =>
+              <li key={idx} className="text-gray-700 flex items-start">
                     <span className="text-nordic-sage mr-2">•</span>
                     <span>{item}</span>
                   </li>
-                ))}
+              )}
               </ul>
             </div>
             
             <div className="bg-nordic-light p-6 rounded-lg">
               <h5 className="font-semibold text-nordic-dark mb-3">What's in for YOU?</h5>
               <ul className="space-y-2">
-                {selectedCaseStudy.benefits.map((benefit, idx) => (
-                  <li key={idx} className="text-gray-700 flex items-start">
+                {selectedCaseStudy.benefits.map((benefit, idx) =>
+              <li key={idx} className="text-gray-700 flex items-start">
                     <span className="text-nordic-sage mr-2">•</span>
                     <span>{benefit}</span>
                   </li>
-                ))}
+              )}
               </ul>
             </div>
           </div>
-        )}
+        }
       </Modal>
 
-    </div>
-  );
+    </div>);
+
 };
 
 export default LandingPage;
