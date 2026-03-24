@@ -367,65 +367,80 @@ const LandingPage = () => {
       <Modal
         isOpen={!!selectedCaseStudy}
         onClose={() => setSelectedCaseStudy(null)}
-        title={selectedCaseStudy?.title || ''}>
-
-        {selectedCaseStudy &&
-        <div className="space-y-6">
-            <div>
-              <h5 className="font-semibold text-nordic-dark mb-2">Context:</h5>
-              <p className="text-gray-700 leading-relaxed">{selectedCaseStudy.context}</p>
+        title={selectedCaseStudy?.title || ''}
+      >
+        {selectedCaseStudy && (
+          <div className="space-y-8">
+            {/* Context Section */}
+            <div className="bg-gradient-to-r from-nordic-sage/10 to-transparent p-6 rounded-lg border-l-4 border-nordic-sage">
+              <h5 className="font-bold text-nordic-sage text-sm uppercase tracking-wide mb-3">The Situation</h5>
+              <p className="text-gray-800 leading-relaxed text-lg">{selectedCaseStudy.context}</p>
             </div>
             
+            {/* Problem Section */}
             <div>
-              <h5 className="font-semibold text-nordic-dark mb-2">Problem:</h5>
-              <ul className="space-y-2">
-                {selectedCaseStudy.problem.map((item, idx) =>
-              <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-nordic-sage mr-2">•</span>
-                    <span>{item}</span>
-                  </li>
-              )}
-              </ul>
+              <h5 className="font-bold text-nordic-dark text-xl mb-4 flex items-center gap-2">
+                <span className="w-8 h-8 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-sm font-bold">!</span>
+                The Challenge
+              </h5>
+              <div className="grid gap-3">
+                {selectedCaseStudy.problem.map((item, idx) => (
+                  <div key={idx} className="flex items-start gap-3 bg-gray-50 p-4 rounded-lg">
+                    <span className="text-red-500 font-bold text-lg mt-0.5">×</span>
+                    <span className="text-gray-700 leading-relaxed">{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
             
-            <div>
-              <h5 className="font-semibold text-nordic-dark mb-2">My role:</h5>
-              <p className="text-gray-700 leading-relaxed mb-3">{selectedCaseStudy.role}</p>
-              <ul className="space-y-2">
-                {selectedCaseStudy.actions.map((action, idx) =>
-              <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-nordic-sage mr-2">•</span>
-                    <span>{action}</span>
-                  </li>
-              )}
-              </ul>
+            {/* My Role Section */}
+            <div className="bg-nordic-white border-2 border-nordic-sage/20 rounded-lg p-6">
+              <h5 className="font-bold text-nordic-dark text-xl mb-3">My Approach</h5>
+              <p className="text-gray-700 leading-relaxed mb-4 italic">{selectedCaseStudy.role}</p>
+              <div className="space-y-3">
+                {selectedCaseStudy.actions.map((action, idx) => (
+                  <div key={idx} className="flex items-start gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 bg-nordic-sage text-white rounded-full flex items-center justify-center text-xs font-bold">
+                      {idx + 1}
+                    </span>
+                    <span className="text-gray-700 leading-relaxed">{action}</span>
+                  </div>
+                ))}
+              </div>
             </div>
             
+            {/* Outcome Section */}
             <div>
-              <h5 className="font-semibold text-nordic-dark mb-2">Outcome:</h5>
-              <ul className="space-y-2">
-                {selectedCaseStudy.outcome.map((item, idx) =>
-              <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-nordic-sage mr-2">•</span>
-                    <span>{item}</span>
-                  </li>
-              )}
-              </ul>
+              <h5 className="font-bold text-nordic-dark text-xl mb-4 flex items-center gap-2">
+                <span className="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-sm font-bold">✓</span>
+                Results Delivered
+              </h5>
+              <div className="grid md:grid-cols-2 gap-4">
+                {selectedCaseStudy.outcome.map((item, idx) => (
+                  <div key={idx} className="bg-gradient-to-br from-green-50 to-transparent p-4 rounded-lg border border-green-200">
+                    <div className="flex items-start gap-3">
+                      <span className="text-green-600 text-xl">✓</span>
+                      <span className="text-gray-800 font-medium leading-relaxed">{item}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
             
-            <div className="bg-nordic-light p-6 rounded-lg">
-              <h5 className="font-semibold text-nordic-dark mb-3">What's in for YOU?</h5>
-              <ul className="space-y-2">
-                {selectedCaseStudy.benefits.map((benefit, idx) =>
-              <li key={idx} className="text-gray-700 flex items-start">
-                    <span className="text-nordic-sage mr-2">•</span>
-                    <span>{benefit}</span>
-                  </li>
-              )}
-              </ul>
+            {/* Benefits Section */}
+            <div className="bg-gradient-to-r from-nordic-sage to-nordic-sage/80 p-8 rounded-xl text-white">
+              <h5 className="font-bold text-2xl mb-6 text-center">What This Means For You</h5>
+              <div className="grid gap-4">
+                {selectedCaseStudy.benefits.map((benefit, idx) => (
+                  <div key={idx} className="flex items-start gap-4 bg-white/10 backdrop-blur-sm p-4 rounded-lg">
+                    <span className="text-white text-2xl font-bold">→</span>
+                    <span className="text-white leading-relaxed text-lg">{benefit}</span>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
-        }
+        )}
       </Modal>
 
     </div>
