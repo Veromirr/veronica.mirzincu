@@ -184,29 +184,31 @@ const LandingPage = () => {
     <div className="min-h-screen bg-nordic-light">
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 bg-nordic-white/95 backdrop-blur-sm z-50 border-b border-nordic-grey">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-bold text-nordic-dark">Veronica Mirzincu</h1>
-          <nav className="flex gap-8">
-            <a href="#home" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Home</a>
-            <a href="#case-studies" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Case Studies</a>
-            <a href="#services" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Services</a>
-            <button onClick={() => navigate('/cv')} className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Resume</button>
-            <a href="#contact" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Contact</a>
-          </nav>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4">
+          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 sm:gap-0">
+            <h1 className="text-lg sm:text-xl font-bold text-nordic-dark">Veronica Mirzincu</h1>
+            <nav className="flex flex-wrap gap-3 sm:gap-8 text-sm sm:text-base">
+              <a href="#home" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Home</a>
+              <a href="#case-studies" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Case Studies</a>
+              <a href="#services" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Services</a>
+              <button onClick={() => navigate('/cv')} className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Resume</button>
+              <a href="#contact" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Contact</a>
+            </nav>
+          </div>
         </div>
       </header>
 
       {/* Home Section */}
-      <section id="home" className="pt-32 pb-24 px-6 bg-nordic-white">
+      <section id="home" className="pt-32 sm:pt-32 pb-16 sm:pb-24 px-4 sm:px-6 bg-nordic-white">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-20 text-center leading-tight">Your marketing partner for strategy and branding
+          <h2 className="text-3xl sm:text-5xl md:text-6xl font-serif font-bold text-nordic-dark mb-12 sm:mb-20 text-center leading-tight">Your marketing partner for strategy and branding
 
           </h2>
           
-          <div className="grid md:grid-cols-2 gap-16 items-start mb-12">
-            {/* Left Column - Text Content */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-start mb-12">
+            {/* Left Column - Text Content - Always first on mobile but image on right on desktop */}
             <div className="max-w-xl">
-              <p className="text-xl text-nordic-dark mb-8 leading-relaxed">
+              <p className="text-lg sm:text-xl text-nordic-dark mb-6 sm:mb-8 leading-relaxed">
                 I am a marketing strategist who helps small businesses turn overwhelming marketing activities into one clear, focused plan:
               </p>
               
@@ -240,7 +242,7 @@ const LandingPage = () => {
                 <img
                   src="https://customer-assets.emergentagent.com/job_portfolio-showcase-991/artifacts/zqqn7i99_IMG_2296.JPG"
                   alt="Marketing Professional"
-                  className="w-full max-w-md object-cover object-center !rounded-t-lg !rounded-b-lg !rounded-l-lg !rounded-r-lg shadow-lg"
+                  className="w-full max-w-sm md:max-w-md object-cover object-center !rounded-t-lg !rounded-b-lg !rounded-l-lg !rounded-r-lg shadow-lg"
                   style={{ height: '100%', minHeight: '100%' }} />
 
               </div>
@@ -248,7 +250,7 @@ const LandingPage = () => {
           </div>
           
           {/* CTA Button */}
-          <div className="text-center">
+          <div className="text-center mt-8 sm:mt-0">
             <a
               href="mailto:Veronicamirzincu@gmail.com"
               className="inline-flex items-center justify-center bg-nordic-sage hover:bg-nordic-sage/90 text-white font-semibold px-10 py-4 rounded-lg shadow-md hover:shadow-lg transition-all text-lg">
@@ -334,21 +336,21 @@ const LandingPage = () => {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 px-6 bg-nordic-sage/10">
+      <section id="contact" className="py-16 sm:py-24 px-4 sm:px-6 bg-nordic-sage/10">
         <div className="max-w-4xl mx-auto text-center">
-          <h3 className="text-4xl font-serif font-bold text-nordic-dark mb-8">Contact Me</h3>
-          <p className="text-nordic-dark text-lg mb-12 leading-relaxed">
+          <h3 className="text-3xl sm:text-4xl font-serif font-bold text-nordic-dark mb-6 sm:mb-8">Contact Me</h3>
+          <p className="text-nordic-dark text-base sm:text-lg mb-8 sm:mb-12 leading-relaxed px-4">
             Curious whether we'd be a good fit? Let's start with a conversation.
           </p>
           
-          <div className="bg-nordic-white p-12 rounded-lg shadow-md border border-nordic-grey inline-block">
-            <div className="w-20 h-20 bg-nordic-sage rounded-full flex items-center justify-center mx-auto mb-6">
-              <Mail className="w-10 h-10 text-white" />
+          <div className="bg-nordic-white p-6 sm:p-12 rounded-lg shadow-md border border-nordic-grey max-w-lg mx-auto">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-nordic-sage rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6">
+              <Mail className="w-8 h-8 sm:w-10 sm:h-10 text-white" />
             </div>
-            <p className="text-gray-600 text-sm uppercase tracking-wide mb-3">Send me an email →</p>
+            <p className="text-gray-600 text-xs sm:text-sm uppercase tracking-wide mb-3">Send me an email →</p>
             <a
               href="mailto:Veronicamirzincu@gmail.com"
-              className="text-2xl font-semibold text-nordic-dark hover:text-nordic-sage transition-colors">veronicamirzincu@gmail.com
+              className="text-lg sm:text-2xl font-semibold text-nordic-dark hover:text-nordic-sage transition-colors break-all">veronicamirzincu@gmail.com
 
 
             </a>
