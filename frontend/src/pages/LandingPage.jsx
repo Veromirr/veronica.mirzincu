@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../components/ui/button';
-import { Mail } from 'lucide-react';
+import { Mail, Menu, X } from 'lucide-react';
 import Modal from '../components/Modal';
 
 const LandingPage = () => {
   const navigate = useNavigate();
   const [selectedCaseStudy, setSelectedCaseStudy] = useState(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const caseStudies = [
   {
@@ -184,17 +185,68 @@ const LandingPage = () => {
     <div className="min-h-screen bg-nordic-light">
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 bg-nordic-white/95 backdrop-blur-sm z-50 border-b border-nordic-grey">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4">
-          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 sm:gap-0">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+          <div className="flex justify-between items-center">
             <h1 className="text-lg sm:text-xl font-bold text-nordic-dark">Veronica Mirzincu</h1>
-            <nav className="flex flex-wrap gap-3 sm:gap-8 text-sm sm:text-base">
+            
+            {/* Desktop Navigation */}
+            <nav className="hidden md:flex gap-8 text-base">
               <a href="#home" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Home</a>
               <a href="#case-studies" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Case Studies</a>
               <a href="#services" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Services</a>
               <button onClick={() => navigate('/cv')} className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Resume</button>
               <a href="#contact" className="text-gray-700 hover:text-nordic-dark transition-colors font-medium">Contact</a>
             </nav>
+            
+            {/* Mobile Menu Button */}
+            <button 
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="md:hidden p-2 text-nordic-dark hover:text-nordic-sage transition-colors"
+              aria-label="Toggle menu"
+            >
+              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
           </div>
+          
+          {/* Mobile Navigation */}
+          {mobileMenuOpen && (
+            <nav className="md:hidden mt-4 pb-4 flex flex-col gap-4 text-base border-t border-nordic-grey pt-4">
+              <a 
+                href="#home" 
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-gray-700 hover:text-nordic-dark transition-colors font-medium"
+              >
+                Home
+              </a>
+              <a 
+                href="#case-studies" 
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-gray-700 hover:text-nordic-dark transition-colors font-medium"
+              >
+                Case Studies
+              </a>
+              <a 
+                href="#services" 
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-gray-700 hover:text-nordic-dark transition-colors font-medium"
+              >
+                Services
+              </a>
+              <button 
+                onClick={() => { navigate('/cv'); setMobileMenuOpen(false); }}
+                className="text-gray-700 hover:text-nordic-dark transition-colors font-medium text-left"
+              >
+                Resume
+              </button>
+              <a 
+                href="#contact" 
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-gray-700 hover:text-nordic-dark transition-colors font-medium"
+              >
+                Contact
+              </a>
+            </nav>
+          )}
         </div>
       </header>
 
