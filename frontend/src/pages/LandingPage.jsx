@@ -371,18 +371,22 @@ const LandingPage = () => {
                 </div>
                 
                 <div className="ml-16">
+                  <p className="text-gray-700 leading-relaxed mb-6 text-base">
+                    {service.description}
+                  </p>
+                  
                   <p className="text-sm font-semibold text-nordic-sage mb-3 uppercase tracking-wide">What you get:</p>
                   <ul className="space-y-3">
-                    {service.benefits.map((benefit, idx) =>
-                  <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
+                    {service.benefits.map((benefit, idx) => (
+                      <li key={idx} className="text-gray-700 flex items-start leading-relaxed">
                         <span className="text-nordic-sage mr-3 mt-1 text-lg">✓</span>
                         <span className="text-base">{benefit}</span>
                       </li>
-                  )}
+                    ))}
                   </ul>
                 </div>
               </div>
-            )}
+            ))}
           </div>
         </div>
       </section>
