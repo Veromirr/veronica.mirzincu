@@ -62,7 +62,6 @@ const CVPage = () => {
                 <div className="flex-1">
                   <h4 className="text-xl font-bold text-nordic-dark mb-1">Marketing and Business Development Coordinator</h4>
                   <p className="text-gray-700 font-medium">Bioscript Group | London, UK | Remote</p>
-                  <p className="text-sm text-nordic-sage italic mt-1">Maternity leave: (Dec 2024 - Dec 2025)</p>
                 </div>
                 <span className="text-sm font-semibold text-nordic-sage ml-4">2022 - 2025</span>
               </div>
