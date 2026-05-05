@@ -1,0 +1,7 @@
+[build]
+  base = "frontend"
+  command = "npm install --include=dev --legacy-peer-deps && npm run build"
+  publish = "build"
+
+[build.environment]
+  NPM_FLAGS = "--include=dev --legacy-peer-deps"
